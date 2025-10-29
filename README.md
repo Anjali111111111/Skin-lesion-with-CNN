@@ -70,3 +70,6 @@ Accuracy: 94%
 ✅ Transfer learning using ResNet-18
 ✅ GPU-accelerated training & inference
 ✅ End-to-end reproducible pipeline
+#links 
+https://drive.google.com/file/d/1oTS5ZS2QCjbSPeA6YRiaYOEAlqe308fY/view?usp=drive_link
+https://drive.google.com/file/d/1Hpsgd3vE95rdAVeB086tbKH-OFpP8ofT/view?usp=sharing
